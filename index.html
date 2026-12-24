@@ -16,7 +16,7 @@ h1{font-size:clamp(44px,6vw,76px);line-height:.98;letter-spacing:-4px;margin:22p
 .hero-art{position:relative;min-height:390px;border:1px solid #ffffff19;border-radius:26px;overflow:hidden;background:linear-gradient(145deg,#211641,#111a31 55%,#111321);box-shadow:0 30px 90px #0008}.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}.hero-art:before{width:300px;height:300px;background:#8b5cf644;right:-60px;top:-80px}.hero-art:after{width:250px;height:250px;background:#32d5ff22;left:-80px;bottom:-100px}
 .art-grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(black,transparent)}.orbit{position:absolute;width:270px;height:270px;border:1px solid #b69bff66;border-radius:50%;top:58px;left:50%;transform:translateX(-50%);box-shadow:0 0 55px #8b5cf622,inset 0 0 55px #8b5cf622}.orbit:before{content:"";position:absolute;inset:27px;border:1px dashed #7edfff66;border-radius:50%}.core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:80px;font-weight:1000;letter-spacing:-8px;text-shadow:0 0 35px #a78bfa}.floating{position:absolute;padding:12px 15px;border:1px solid #ffffff2b;background:#101322cc;backdrop-filter:blur(12px);border-radius:13px;font-size:12px;font-weight:800}.f1{top:52px;left:22px}.f2{right:20px;bottom:62px}.f3{left:32px;bottom:40px;color:#7de6ff}
 section{padding:44px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px;gap:20px}.kicker{color:#a78bfa;font-size:11px;letter-spacing:1.7px;font-weight:900}.section-head h2{font-size:30px;letter-spacing:-1px;margin:5px 0 0}.sub{color:var(--muted);margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#15182a,#10121e);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:190px;transition:.22s}.card:hover{transform:translateY(-5px);border-color:#8b5cf688;box-shadow:0 18px 40px #0005}.icon{width:44px;height:44px;border-radius:13px;background:#8b5cf622;display:grid;place-items:center;font-size:22px;margin-bottom:18px}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;margin-top:18px;color:#b9a5ff;font-size:11px;font-weight:850;letter-spacing:1px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.games-cards{grid-template-columns:repeat(2,1fr)}.card{background:linear-gradient(145deg,#15182a,#10121e);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:190px;transition:.22s}.card:hover{transform:translateY(-5px);border-color:#8b5cf688;box-shadow:0 18px 40px #0005}.icon{width:44px;height:44px;border-radius:13px;background:#8b5cf622;display:grid;place-items:center;font-size:22px;margin-bottom:18px}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;margin-top:18px;color:#b9a5ff;font-size:11px;font-weight:850;letter-spacing:1px}
 .feature{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature-box{padding:26px;border-radius:20px;background:linear-gradient(130deg,#17152c,#111b2b);border:1px solid var(--line)}.feature-box h3{font-size:22px;margin:8px 0}.feature-box p{color:var(--muted)}.mini-label{font-size:11px;color:#7de6ff;letter-spacing:1.3px;font-weight:900}
 .join{margin:45px 0 70px;padding:38px;border-radius:24px;background:linear-gradient(110deg,#38216e,#182a4a);border:1px solid #a78bfa55;display:flex;align-items:center;justify-content:space-between;gap:20px}.join h2{font-size:28px;margin:0 0 6px}.join p{color:#d0c8e8;margin:0}
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
@@ -25,12 +25,62 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#20243a;border:1px solid #555b7b;padding:12px 18px;border-radius:12px;transition:.25s;z-index:40;max-width:calc(100% - 30px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:800px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:330px}.cards{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr}.join{align-items:flex-start;flex-direction:column}}
 @media(max-width:520px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.actions .btn:first-child{display:none}.hero{gap:26px}h1{letter-spacing:-2.5px}.stats{gap:18px}.cards{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.join{padding:25px}.hero-art{min-height:290px}.orbit{width:220px;height:220px}.core{font-size:65px}}
+
+.tournament-panel{background:linear-gradient(145deg,#15182a,#10121e);border:1px solid var(--line);border-radius:20px;padding:22px}
+.tournament-toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.tournament-toolbar label{display:block;color:#c5c8d8;font-size:13px}
+.tournament-toolbar .field{margin:6px 0 0;width:100%}
+.tournament-source{font-size:12px;color:var(--muted);margin:8px 0 18px}
+.tournament-list{display:grid;grid-template-columns:1fr;gap:10px}
+.tournament-card{display:flex;align-items:center;gap:22px;position:relative;min-height:126px;background:#252529;border:1px solid #303036;border-radius:13px;padding:12px 18px;overflow:hidden;transition:border-color .18s,background .18s}
+.tournament-card:hover{border-color:#686873;background:#2b2b30}
+.tournament-art{flex:0 0 178px;width:178px;height:101px;border-radius:12px;overflow:hidden;background:#17171b}
+.tournament-art img{display:block;width:100%;height:100%;object-fit:cover}
+.tournament-info{flex:1;min-width:0}
+.tournament-card h3{font-size:17px;line-height:1.22;margin:5px 0 7px;color:#f5f5f7;font-weight:850}
+.tournament-date{font-size:13px;font-weight:800;color:#d5d5d9}
+.tournament-season{font-size:11px;color:#b9b9c0;font-weight:800;text-transform:uppercase;margin-top:4px}
+.tournament-platforms{display:flex;align-items:center;gap:9px;color:#c5c5ca;font-size:17px;margin-top:7px}
+.tournament-side{width:105px;flex:0 0 105px;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.tournament-chip{font-size:11px;color:#ededf0;background:#414148;border-radius:5px;padding:4px 8px;font-weight:850;font-style:italic}
+.tournament-state{font-size:11px;font-weight:850;text-align:right}
+.tournament-state.upcoming{color:#b6a2ff}.tournament-state.live{color:#54e2a2}.tournament-state.finished{color:#a3a3aa}
+.tournament-card a{display:none}
+.tournament-meta{display:none}
+.tournament-empty{grid-column:1/-1;color:var(--muted);padding:18px;border:1px dashed #343953;border-radius:12px}
+.tournament-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:700px){.tournament-toolbar{grid-template-columns:1fr}.tournament-card{gap:12px;padding:10px;align-items:flex-start}.tournament-art{flex-basis:112px;width:112px;height:76px}.tournament-card h3{font-size:13px}.tournament-date{font-size:11px}.tournament-side{width:60px;flex-basis:60px}.tournament-platforms{font-size:14px;gap:5px}}
+
+
+/* Fortnite news */
+.news-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 18px}
+.news-toolbar p{margin:0;color:var(--muted);font-size:13px}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.news-card{background:linear-gradient(145deg,#20212a,#171820);border:1px solid #30313d;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-height:260px;transition:transform .2s,border-color .2s}
+.news-card:hover{transform:translateY(-3px);border-color:#7560d8}
+.news-cover{height:120px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 20%,#7449d8,transparent 38%),linear-gradient(120deg,#171c45,#24204a 55%,#111827)}
+.news-cover:before{content:"";position:absolute;width:170px;height:170px;border:1px solid #ffffff25;transform:rotate(35deg);border-radius:28px;right:18px;top:-75px;box-shadow:0 0 0 18px #ffffff08,0 0 0 38px #ffffff05}
+.news-cover span{font-size:34px;filter:drop-shadow(0 5px 12px #0008);z-index:1}
+.news-cover small{position:absolute;left:14px;bottom:12px;color:#fff;font-size:10px;font-weight:900;letter-spacing:1.5px}
+.news-body{padding:15px;display:flex;flex-direction:column;flex:1}
+.news-meta{font-size:11px;color:#a6a8b8;display:flex;gap:8px;flex-wrap:wrap;margin-bottom:9px}
+.news-category{color:#c1b2ff;font-weight:900;text-transform:uppercase;letter-spacing:.7px}
+.news-body h3{font-size:16px;line-height:1.35;margin:0 0 9px;color:#f5f5f8}
+.news-body p{font-size:13px;line-height:1.5;color:#b9bac6;margin:0 0 14px}
+.news-source{font-size:11px;color:#8e91a4;margin-top:auto;padding-top:10px}
+.news-read{display:inline-flex;align-items:center;gap:7px;color:#c5b8ff;font-size:12px;font-weight:900;text-decoration:none;margin-top:12px}
+.news-read:hover{color:#fff}
+.news-empty{grid-column:1/-1;border:1px dashed #3b3d4d;padding:24px;border-radius:14px;color:var(--muted);text-align:center}
+.news-status{font-size:12px;color:#8f93a8;margin-top:12px}
+@media(max-width:850px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.news-grid{grid-template-columns:1fr}.news-cover{height:145px}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#">TRIMER<span>.COM</span></a>
-<nav class="links"><a href="#games">Игры</a><a href="#community">Сообщество</a><a href="#teammates">Тиммейты</a><a href="#events">События</a><a href="#about">О проекте</a></nav>
+<nav class="links"><a href="#games">Игры</a><a href="#community">Сообщество</a><a href="#teammates">Тиммейты</a><a href="#competitions">Состязания</a><a href="#news">Новости</a><a href="#about">О проекте</a></nav>
 <div class="actions"><button class="btn" id="profileBtn" onclick="showProfile()">Мой профиль</button><button class="btn primary" id="authBtn" onclick="openModal()">Войти</button></div>
 </div></header>
 <div class="wrap"><div class="profile" id="profilePanel"><div><span class="avatar" id="avatarLetter">T</span><strong id="profileName">Игрок</strong><div style="color:#9da3bd;font-size:13px" id="profileEmail"></div></div><button class="btn" onclick="signOut()">Выйти из аккаунта</button></div></div>
@@ -44,8 +94,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <div class="hero-art"><div class="art-grid"></div><div class="orbit"><div class="core">T</div></div><div class="floating f1">⚡ TRIMER ARENA</div><div class="floating f2">НОВЫЙ УРОВЕНЬ КАЖДЫЙ ДЕНЬ</div><div class="floating f3">● ИГРОВОЕ СООБЩЕСТВО</div></div>
 </div>
 <section id="games"><div class="wrap"><div class="section-head"><div><div class="kicker">ВЫБИРАЙ СВОЮ ИГРУ</div><h2>Твоя игровая территория</h2></div><p class="sub">Играй на своём уровне. Расти каждый день.</p></div>
-<div class="cards"><article class="card"><div class="icon">🪂</div><h3>Fortnite</h3><p>Новости, турниры, поиск тиммейтов и всё о королевской битве.</p><span class="tag">КОРОЛЕВСКАЯ БИТВА</span></article>
-<article class="card"><div class="icon">🎯</div><h3>Valorant</h3><p>Тактика, командная игра и путь к новым рангам.</p><span class="tag">ТАКТИЧЕСКИЙ ШУТЕР</span></article>
+<div class="cards games-cards"><article class="card"><div class="icon">🪂</div><h3>Fortnite</h3><p>Новости, турниры, поиск тиммейтов и всё о королевской битве.</p><span class="tag">КОРОЛЕВСКАЯ БИТВА</span></article>
 <article class="card"><div class="icon">⚔️</div><h3>Другие игры</h3><p>Открывай новые игры и находи единомышленников.</p><span class="tag">ОТКРЫВАЙ НОВОЕ</span></article></div></div></section>
 <section id="community"><div class="wrap"><div class="section-head"><div><div class="kicker">БОЛЬШЕ, ЧЕМ ИГРА</div><h2>Играй не в одиночку</h2></div></div>
 <div class="feature"><div class="feature-box"><div class="mini-label">01 / КОМАНДА</div><h3>Найди свою команду</h3><p>Объединяйся с игроками, общайся и вместе двигайтесь к победе.</p></div><div class="feature-box"><div class="mini-label">02 / РАЗВИТИЕ</div><h3>Становись сильнее</h3><p>Следи за игровыми новостями, изучай стратегии и делись опытом.</p></div></div></div></section>
@@ -59,10 +108,28 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <div><label for="playerPlatform">Платформа</label><select class="field" id="playerPlatform"><option value="PC">PC</option><option value="PlayStation">PlayStation</option><option value="Xbox">Xbox</option><option value="Any">Любая</option></select></div>
 </div><button class="btn primary" id="savePlayerBtn" onclick="saveTeammateProfile()">Сохранить профиль игрока</button><div class="status" id="teammateStatus" role="status"></div><p class="finder-note">PR указывается вручную и не проверяется автоматически. Добавляй ссылку на свой профиль для подтверждения другими игроками.</p></div>
 <div id="teammateSearch" style="display:none"><div class="filter-row"><input class="field" id="minPR" type="number" min="0" placeholder="PR от"><input class="field" id="maxPR" type="number" min="0" placeholder="PR до"><select class="field" id="filterRegion"><option value="">Все регионы</option><option>EU</option><option>NAC</option><option>NAE</option><option>NAW</option><option>ME</option><option>ASIA</option><option>OCE</option><option>BR</option></select><select class="field" id="filterPlatform"><option value="">Любая платформа</option><option>PC</option><option>PlayStation</option><option>Xbox</option><option>Any</option></select><button class="btn" onclick="loadTeammates()">Найти</button></div><div class="status" id="searchStatus" role="status"></div><div class="players" id="playersList"></div></div></div></div></section>
-<section id="events"><div class="wrap"><div class="section-head"><div><div class="kicker">ЧТО ДАЛЬШЕ</div><h2>События и обновления</h2></div></div>
-<div class="cards"><article class="card"><div class="icon">🏆</div><h3>Турниры</h3><p>В будущем здесь появятся турниры и соревнования сообщества.</p><span class="tag">СКОРО</span></article><article class="card"><div class="icon">📰</div><h3>Игровые новости</h3><p>Важные обновления и интересные события из мира игр.</p><span class="tag">СКОРО</span></article><article class="card"><div class="icon">💬</div><h3>Общение</h3><p>Создавай знакомства, делись достижениями и ищи напарников.</p><span class="tag">СКОРО</span></article></div></div></section>
+<section id="competitions"><div class="wrap"><div class="section-head"><div><div class="kicker">FORTNITE COMPETITIVE</div><h2>Расписание турниров Fortnite</h2></div><p class="sub">Расписание Epic Games · время по выбранному региону</p></div>
+<div class="tournament-panel">
+ <div class="tournament-toolbar"><label>Регион <select id="tournamentRegion" class="field" onchange="renderOfficialTournaments()"><option value="EU">EU — Европа</option><option value="NAC">NAC — Северная Америка (центр)</option><option value="NAE">NAE — Северная Америка (восток)</option><option value="NAW">NAW — Северная Америка (запад)</option><option value="ME">ME — Ближний Восток</option><option value="ASIA">ASIA — Азия</option><option value="OCE">OCE — Океания</option><option value="BR">BR — Бразилия</option></select></label>
+ <label>Формат <select id="tournamentFormat" class="field" onchange="renderOfficialTournaments()"><option value="">Все форматы</option><option value="Solo">Solo</option><option value="Duo">Duo</option><option value="Trio">Trio</option><option value="Squads">Squads</option></select></label>
+ <label>Статус <select id="tournamentStatus" class="field" onchange="renderOfficialTournaments()"><option value="">Все статусы</option><option value="upcoming">Скоро начнётся</option><option value="live">Идёт сейчас</option><option value="finished">Завершён</option></select></label>
+ </div>
+ <div class="tournament-source">Список основан на опубликованном расписании Epic Games. Время указано для выбранного региона. Перед участием проверяй изменения в официальном календаре.</div>
+ <div id="officialTournamentList" class="tournament-list" aria-live="polite"></div>
+ <div class="tournament-links"><a id="officialScheduleLink" class="btn primary" href="https://www.fortnite.com/competitive/schedule?region=EU" target="_blank" rel="noopener">Полное расписание Epic Games ↗</a><a class="btn" href="https://www.fortnite.com/competitive/rules-library" target="_blank" rel="noopener">Библиотека правил ↗</a></div>
+</div>
+<div class="cards" style="margin-top:18px"><article class="card"><div class="icon">📰</div><h3>Игровые новости</h3><p>Важные обновления и интересные события из мира игр.</p><span class="tag">СКОРО</span></article><article class="card"><div class="icon">💬</div><h3>Общение</h3><p>Создавай знакомства, делись достижениями и ищи напарников.</p><span class="tag">СКОРО</span></article></div></div></section>
+
+<section id="news"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">FORTNITE / LATEST UPDATES</div><h2>Новости Fortnite</h2></div><p class="sub">Свежие публикации и события из мира Fortnite</p></div>
+ <div class="news-toolbar"><p>Лента автоматически обновляется каждый день. Последние публикации — сверху.</p><button class="btn" id="refreshNewsBtn" onclick="loadFortniteNews(true)">↻ Обновить новости</button></div>
+ <div id="fortniteNewsGrid" class="news-grid" aria-live="polite"><div class="news-empty">Загружаем свежие новости Fortnite…</div></div>
+ <div id="newsStatus" class="news-status" role="status"></div>
+ <div class="tournament-links"><a class="btn primary" href="https://www.fortnite.com/news?lang=ru" target="_blank" rel="noopener">Официальные новости Epic Games ↗</a></div>
+</div></section>
+
 <div class="wrap"><div class="join" id="about"><div><h2>Готов стать частью Trimer?</h2><p>Это только начало. Давай строить игровое сообщество вместе.</p></div><button class="btn primary" onclick="openModal('signup')">Создать аккаунт ↗</button></div></div>
-</main><footer><div class="wrap foot"><div><a class="brand" href="#">TRIMER<span>.COM</span></a><div>Играй на своём уровне.</div></div><div>© 2026 TRIMER.COM</div></div></footer>
+</main><footer><div class="wrap foot"><div><a class="brand" href="#">TRIMER<span>.COM</span></a><div>Играй на своём уровне.</div></div><div>© 2026 TRIMER.COM</div></div><div class="made-by" style="text-align:center;margin-top:14px;font-size:10px;letter-spacing:1px;color:#777d96">made by ARKESHA</div></footer>
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="dialog"><button class="close" onclick="closeModal()">×</button><h2 id="modalTitle">Вход в TRIMER</h2><p id="modalDesc">Войди в свой игровой аккаунт.</p>
 <div id="nameWrap" style="display:none"><label for="nick">Игровой никнейм</label><input class="field" id="nick" maxlength="24" placeholder="Например, TrimerPlayer"></div>
 <label for="email">Электронная почта</label><input class="field" id="email" type="email" autocomplete="email" placeholder="you@example.com">
@@ -148,7 +215,146 @@ async function loadTeammates(){
 }
 function escapeHTML(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 
+
+// Official Fortnite tournament schedule snapshot, based on Epic Games' published 2027 calendar.
+// Event status is calculated from the visitor's current time. Region-specific times are shown as published by Epic.
+const officialTournamentData = [];
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'18:00',end:'21:00',region:'EU',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'18:00',end:'21:00',region:'EU',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'18:00',end:'21:00',region:'EU',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'18:00',end:'21:00',region:'EU',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'18:00',end:'21:00',region:'EU',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'18:00',end:'20:30',region:'EU',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'18:00',end:'21:00',region:'EU',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'18:00',end:'20:00',region:'EU',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAC',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAC',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAC',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'23:00',end:'02:00',region:'NAC',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'23:00',end:'02:00',region:'NAC',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'23:00',end:'01:30',region:'NAC',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'23:00',end:'02:00',region:'NAC',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'23:00',end:'01:00',region:'NAC',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAC'});
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAE',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAE',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAE',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'23:00',end:'02:00',region:'NAE',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'23:00',end:'02:00',region:'NAE',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'23:00',end:'01:30',region:'NAE',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'23:00',end:'02:00',region:'NAE',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'23:00',end:'01:00',region:'NAE',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAE'});
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAW',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAW',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'23:00',end:'02:00',region:'NAW',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'23:00',end:'02:00',region:'NAW',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'23:00',end:'02:00',region:'NAW',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'23:00',end:'01:30',region:'NAW',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'23:00',end:'02:00',region:'NAW',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'23:00',end:'01:00',region:'NAW',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=NAW'});
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'15:00',end:'18:00',region:'ME',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'15:00',end:'18:00',region:'ME',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'15:00',end:'18:00',region:'ME',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'15:00',end:'18:00',region:'ME',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'15:00',end:'18:00',region:'ME',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'15:00',end:'17:30',region:'ME',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'15:00',end:'18:00',region:'ME',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'15:00',end:'17:00',region:'ME',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ME'});
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'09:00',end:'12:00',region:'ASIA',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'09:00',end:'12:00',region:'ASIA',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'09:00',end:'12:00',region:'ASIA',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'09:00',end:'12:00',region:'ASIA',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'09:00',end:'12:00',region:'ASIA',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'09:00',end:'11:30',region:'ASIA',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'09:00',end:'12:00',region:'ASIA',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'09:00',end:'11:00',region:'ASIA',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=ASIA'});
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'07:00',end:'10:00',region:'OCE',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'07:00',end:'10:00',region:'OCE',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'07:00',end:'10:00',region:'OCE',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'07:00',end:'10:00',region:'OCE',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'07:00',end:'10:00',region:'OCE',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'07:00',end:'09:30',region:'OCE',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'07:00',end:'10:00',region:'OCE',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'07:00',end:'09:00',region:'OCE',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=OCE'});
+officialTournamentData.push({name:'Solo Ranked Cup — Zero Build',date:'2027-01-04',start:'21:00',end:'00:00',region:'BR',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Solo Ranked Cup — Battle Royale',date:'2027-01-04',start:'21:00',end:'00:00',region:'BR',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Battle Royale PR Cup',date:'2027-01-04',start:'21:00',end:'00:00',region:'BR',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Battle Royale',date:'2027-01-05',start:'21:00',end:'00:00',region:'BR',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Duos Reload Ranked Cup — Zero Build',date:'2027-01-05',start:'21:00',end:'00:00',region:'BR',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Reload PR Cup',date:'2027-01-05',start:'21:00',end:'23:30',region:'BR',format:'Duo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Trios Ranked Cup — Battle Royale',date:'2027-01-09',start:'21:00',end:'00:00',region:'BR',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Arenas Circuit',date:'2027-01-09',start:'21:00',end:'23:00',region:'BR',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=BR'});
+officialTournamentData.push({name:'Fortnite Performance Evaluation — Session 1',date:'2027-01-07',start:'17:00',end:'19:00',region:'EU',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Fortnite Performance Evaluation — Session 2',date:'2027-01-07',start:'20:00',end:'22:00',region:'EU',format:'Trio',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Arenas Fight Night — Session 1',date:'2027-01-08',start:'16:00',end:'16:29',region:'EU',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+officialTournamentData.push({name:'Arenas Fight Night — Session 2',date:'2027-01-08',start:'16:30',end:'17:00',region:'EU',format:'Solo',rules:'https://www.fortnite.com/competitive/rules-library',schedule:'https://www.fortnite.com/competitive/schedule?region=EU'});
+function tournamentDateTime(ev,part){const offsets={EU:'+01:00',NAC:'-06:00',NAE:'-05:00',NAW:'-08:00',ME:'+03:00',ASIA:'+08:00',OCE:'+10:00',BR:'-03:00'};const d=new Date(`${ev.date}T${ev[part]}:00${offsets[ev.region]||'+01:00'}`);if(part==='end'&&ev.end<ev.start)d.setDate(d.getDate()+1);return d}
+function tournamentState(ev){const now=Date.now(),a=tournamentDateTime(ev,'start').getTime(),b=tournamentDateTime(ev,'end').getTime();return now<a?'upcoming':now<=b?'live':'finished'}
+function renderOfficialTournaments(){
+ const region=document.getElementById('tournamentRegion').value,format=document.getElementById('tournamentFormat').value,statusFilter=document.getElementById('tournamentStatus').value;
+ const list=document.getElementById('officialTournamentList'),link=document.getElementById('officialScheduleLink');
+ link.href=`https://www.fortnite.com/competitive/schedule?region=${encodeURIComponent(region)}`;
+ const events=officialTournamentData.filter(e=>e.region===region&&(!format||e.format===format)&&(!statusFilter||tournamentState(e)===statusFilter)).sort((a,b)=>tournamentDateTime(a,'start')-tournamentDateTime(b,'start'));
+ if(!events.length){list.innerHTML=`<div class="tournament-empty">В этом списке пока нет опубликованных карточек для выбранного фильтра. Открой полное официальное расписание Epic Games — там доступны все турниры и возможные обновления.</div>`;return}
+ const fmt=new Intl.DateTimeFormat('ru-RU',{day:'2-digit',month:'long',year:'numeric'});
+ const labels={upcoming:'Скоро начнётся',live:'Идёт сейчас',finished:'Завершён'};
+ list.innerHTML=events.map((e,i)=>{const state=tournamentState(e);const n=e.name.toLowerCase();const art=n.includes('оценоч')?'placement-trials.jpg':(n.includes('денеж')||n.includes('приз')?'cash-prize-trio.jpg':'ranked-cups.jpg');const start=tournamentDateTime(e,'start');const end=tournamentDateTime(e,'end');const dayEnd=fmt.format(end);const dayStart=fmt.format(start);const dateLine=dayStart===dayEnd?`${dayStart} · ${e.start}–${e.end}`:`${dayStart}, ${e.start} – ${dayEnd}, ${e.end}`;return `<article class="tournament-card"><div class="tournament-art"><img src="assets/${art}" alt="${escapeHTML(e.name)}"></div><div class="tournament-info"><div class="tournament-date">${dateLine}</div><div class="tournament-season">СЕЗОН: 1 – РАУНД 1</div><h3>${escapeHTML(e.name)}</h3><div class="tournament-platforms" aria-label="Поддерживаемые платформы"><span title="Xbox">◉</span><span title="PlayStation">◉</span><span title="Mobile">▯</span><span title="PC">▱</span><span title="Nintendo Switch">▣</span></div></div><div class="tournament-side"><div class="tournament-chip">${e.format}</div><div class="tournament-chip">${e.region}</div><div class="tournament-state ${state}">${labels[state]}</div><a href="${e.rules}" target="_blank" rel="noopener">Правила</a></div></article>`}).join('');
+}
+
+
+const NEWS_FALLBACK = [
+ {title:"Официальные новости Fortnite",description:"Открывай официальные публикации, анонсы обновлений, события и новости соревновательного Fortnite.",source:"Epic Games",publishedAt:"",url:"https://www.fortnite.com/news?lang=ru",category:"Официально"}
+];
+function newsCategory(title){
+ const t=(title||"").toLowerCase();
+ if(/fncs|competitive|соревн|турнир|cup|кубок|esport/.test(t)) return "Соревнования";
+ if(/update|обновлен|patch|патч|верси|v\d/.test(t)) return "Обновления";
+ if(/winterfest|event|событи|live|ивент/.test(t)) return "События";
+ if(/lego|festival|reload|creative|uefn|ог|огн/.test(t)) return "Режимы";
+ return "Новости";
+}
+function newsDate(value){
+ if(!value) return "Дата не указана";
+ const d=new Date(value); if(Number.isNaN(d.getTime())) return "Дата не указана";
+ return new Intl.DateTimeFormat("ru-RU",{day:"2-digit",month:"long",year:"numeric"}).format(d);
+}
+function safeNewsUrl(value){
+ try{const u=new URL(value);return (u.protocol==="https:"||u.protocol==="http:")?u.href:"https://www.fortnite.com/news?lang=ru"}catch{return "https://www.fortnite.com/news?lang=ru"}
+}
+function renderFortniteNews(items){
+ const grid=document.getElementById("fortniteNewsGrid");
+ if(!Array.isArray(items)||!items.length){items=NEWS_FALLBACK;}
+ const icons={"Соревнования":"🏆","Обновления":"⚙️","События":"🎉","Режимы":"🎮","Новости":"📰","Официально":"🌐"};
+ grid.innerHTML=items.slice(0,18).map(item=>{
+  const title=escapeHTML(item.title||"Новости Fortnite");
+  const desc=escapeHTML((item.description||"Открой публикацию, чтобы узнать подробности.").slice(0,260));
+  const source=escapeHTML(item.source||"Fortnite");
+  const category=escapeHTML(item.category||newsCategory(item.title));
+  const url=safeNewsUrl(item.url);
+  return `<article class="news-card"><div class="news-cover"><span>${icons[category]||"📰"}</span><small>TRIMER.COM · FORTNITE</small></div><div class="news-body"><div class="news-meta"><span class="news-category">${category}</span><span>${newsDate(item.publishedAt)}</span></div><h3>${title}</h3><p>${desc}</p><div class="news-source">Источник: ${source}</div><a class="news-read" href="${url}" target="_blank" rel="noopener noreferrer">Читать полностью ↗</a></div></article>`;
+ }).join("");
+}
+async function loadFortniteNews(force=false){
+ const grid=document.getElementById("fortniteNewsGrid"),status=document.getElementById("newsStatus"),button=document.getElementById("refreshNewsBtn");
+ if(!grid||!status)return;
+ if(force)grid.innerHTML='<div class="news-empty">Обновляем ленту…</div>';
+ if(button){button.disabled=true;button.textContent="Загружаем…"}
+ try{
+  const response=await fetch("./news.json?ts="+Date.now(),{cache:"no-store"});
+  if(!response.ok)throw new Error("news.json not available");
+  const payload=await response.json();
+  const items=Array.isArray(payload)?payload:(payload.articles||[]);
+  renderFortniteNews(items);
+  status.textContent=payload.updatedAt?"Последнее обновление ленты: "+newsDate(payload.updatedAt):"Лента загружена.";
+ }catch(error){
+  renderFortniteNews(NEWS_FALLBACK);
+  status.textContent="Автоматическая лента пока не подключена. Открывай официальный раздел новостей Fortnite.";
+ }
+ if(button){button.disabled=false;button.textContent="↻ Обновить новости"}
+}
+
 client.auth.onAuthStateChange((_event,session)=>{refreshSession(session);setTimeout(updateTeammateUI,0)});
+renderOfficialTournaments();
+loadFortniteNews();
 client.auth.getSession().then(({data})=>{refreshSession(data.session);updateTeammateUI()});
 </script>
 </body></html>
